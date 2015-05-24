@@ -1,1 +1,1 @@
-Welcome to the 7HUD wiki!
+Welcome to the andryHUD wiki!
